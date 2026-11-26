@@ -1,15 +1,15 @@
 schema_version: 1
 
 context:
-  version: 1.8.13
+  version: "1.9.0"
 
 package:
   name: livekit-plugins-elevenlabs
   version: ${{ version }}
 
 source:
-  - url: https://files.pythonhosted.org/packages/17/5c/7ec9e3735a5f556d6c56cca3fea1f7854dacf91c643de89e46cd48cb8a86/livekit_plugins_elevenlabs-${{ version }}.tar.gz
-    sha256: 8f8434fd9c442d7a00788a7b83364ef3a954a35f464646f8b29667a28d733d19
+  - url: https://files.pythonhosted.org/packages/94/52/501e04ff736f63bb982c5d1021b2391fbff1e61cc496386042ebb7a020e5/livekit_plugins_elevenlabs-${{ version }}.tar.gz
+    sha256: 0f8b439d79aa4ec428ad0eeb67f82b83d8a628360b67303ded0a849e0a3101da
   - url: https://raw.githubusercontent.com/livekit/agents/refs/tags/livekit-agents%40${{ version }}/LICENSE
     sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
     file_name: LICENSE
